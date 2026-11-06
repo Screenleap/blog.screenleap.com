@@ -2,5 +2,7 @@ User-agent: *
 Disallow: /wp-admin/
 Allow: /wp-admin/admin-ajax.php
 
+Sitemap: https://blog.screenleap.com/wp-sitemap.xml
+
 Sitemap: https://blog.screenleap.com/sitemap.xml
 Sitemap: https://blog.screenleap.com/sitemap.html
